@@ -1,0 +1,24 @@
+# Python & OS
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.venv/
+venv/
+env/
+
+# Data & Models
+data/
+checkpoints/
+models_chk/
+*.pth
+*.pt
+*.tflite
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs & temp
+*.log
+*.tmp
